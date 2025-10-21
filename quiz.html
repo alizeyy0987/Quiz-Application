@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuizApp - Alizaa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="alizaa5">
+  <div class="quiz-container alizaa6">
+    <h1>Welcome, <span id="userName"></span>!</h1>
+    <div id="timer">30:00</div>
+    <h2 id="questionText" class="animate"></h2>
+    <div id="options"></div>
+
+
+    <div>
+    <button id="nextBtn" onclick="nextQuestion()" class="Btn">Next</button>
+    </div>
+  </div>
+
+  <div id="resultScreen" class="hidden animate"></div>
+  <div id="celebration"></div>
+  <div id="sadOverlay"></div>
+
+  <audio id="passMusic" src="https://cdn.pixabay.com/download/audio/2022/03/14/audio_7753f9937f.mp3" preload="auto"></audio>
+  <audio id="failMusic" src="https://cdn.pixabay.com/download/audio/2021/11/08/audio_7b86c91c22.mp3" preload="auto"></audio>
+
+  <script src="index.js"></script>
+</body>
+</html>
